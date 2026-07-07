@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37111.16 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OsrsMoneyMakerTracker.Core", "OsrsMoneyMakerTracker.Core\OsrsMoneyMakerTracker.Core.csproj", "{01EF0A8B-C94B-4DD0-B407-EB8177D06789}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OsrsMoneyMakerTracker.Wpf", "OsrsMoneyMakerTracker.Wpf\OsrsMoneyMakerTracker.Wpf.csproj", "{5EB38D63-490C-48C0-8DD9-3736365A9BB0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{01EF0A8B-C94B-4DD0-B407-EB8177D06789}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{01EF0A8B-C94B-4DD0-B407-EB8177D06789}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{01EF0A8B-C94B-4DD0-B407-EB8177D06789}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5EB38D63-490C-48C0-8DD9-3736365A9BB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EB38D63-490C-48C0-8DD9-3736365A9BB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EB38D63-490C-48C0-8DD9-3736365A9BB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EB38D63-490C-48C0-8DD9-3736365A9BB0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
